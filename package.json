@@ -1,0 +1,14 @@
+{
+  "name": "context-budget-plan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan token budgets for context window sections.",
+  "author": "Haruto Kobayashi",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/plan.test.ts",
+    "check": "node --experimental-strip-types --check src/plan.ts && node --experimental-strip-types --check src/cli.ts"
+  }
+}
